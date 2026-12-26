@@ -1,0 +1,257 @@
+{
+ "audited_at_utc": "2026-12-25T20:41:17Z",
+ "scope": "alle 8 Python-Dateien im eingefrorenen Commit; ausgefuehrt wurden nur test_mh021.py und lauf.py in isolierten Kopien",
+ "files": {
+  "files/mh-02-1/scripts/bericht.py": {
+   "imports": [
+    "hashlib",
+    "json",
+    "os",
+    "stat",
+    "unicodedata"
+   ],
+   "reads": [
+    {
+     "line": 11,
+     "mode": "",
+     "expr": "open(os.path.join(OUT, 'ergebnis.json'), encoding='utf-8')"
+    },
+    {
+     "line": 12,
+     "mode": "",
+     "expr": "open(os.path.join(OUT, 'raw', 'lauf.txt'), encoding='utf-8')"
+    },
+    {
+     "line": 13,
+     "mode": "",
+     "expr": "open(os.path.join(OUT, 'tests', 'testergebnis.txt'), encoding='utf-8')"
+    },
+    {
+     "line": 459,
+     "mode": "",
+     "expr": "open(os.path.join(OUT, 'REPORT.md'), encoding='utf-8')"
+    },
+    {
+     "line": 508,
+     "mode": "rb",
+     "expr": "open(p, 'rb')"
+    }
+   ],
+   "writes": [
+    {
+     "line": 225,
+     "mode": "w",
+     "expr": "open(os.path.join(OUT, 'REPORT.md'), 'w', encoding='utf-8')"
+    },
+    {
+     "line": 495,
+     "mode": "wb",
+     "expr": "open(pdf, 'wb')"
+    },
+    {
+     "line": 510,
+     "mode": "w",
+     "expr": "open(os.path.join(OUT, 'SHA256SUMS.txt'), 'w', encoding='utf-8', newline='\\n')"
+    }
+   ]
+  },
+  "files/mh-02-1/scripts/lauf.py": {
+   "imports": [
+    "collections",
+    "csv",
+    "datetime",
+    "json",
+    "math",
+    "mh021_auswertung",
+    "os",
+    "re",
+    "sys"
+   ],
+   "reads": [
+    {
+     "line": 36,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'solana-sample.jsonl'), encoding='utf-8')"
+    },
+    {
+     "line": 50,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'sol-usd-kurse.json'), encoding='utf-8')"
+    },
+    {
+     "line": 53,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'mh02-ergebnis.json'), encoding='utf-8')"
+    },
+    {
+     "line": 180,
+     "mode": "",
+     "expr": "open(tp, encoding='utf-8', errors='replace')"
+    }
+   ],
+   "writes": [
+    {
+     "line": 143,
+     "mode": "w",
+     "expr": "open(os.path.join(PROJ, 'vergleich.csv'), 'w', newline='', encoding='utf-8')"
+    },
+    {
+     "line": 276,
+     "mode": "w",
+     "expr": "open(os.path.join(PROJ, 'ergebnis.json'), 'w', encoding='utf-8')"
+    },
+    {
+     "line": 315,
+     "mode": "w",
+     "expr": "open(os.path.join(PROJ, 'raw', 'lauf.txt'), 'w', encoding='utf-8')"
+    }
+   ]
+  },
+  "files/mh-02-1/scripts/mh021_auswertung.py": {
+   "imports": [
+    "collections"
+   ],
+   "reads": [],
+   "writes": []
+  },
+  "files/mh-02-1/tests/test_mh021.py": {
+   "imports": [
+    "json",
+    "math",
+    "mh021_auswertung",
+    "os",
+    "sys",
+    "unittest"
+   ],
+   "reads": [
+    {
+     "line": 232,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'solana-sample.jsonl'), encoding='utf-8')"
+    },
+    {
+     "line": 240,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'sol-usd-kurse.json'), encoding='utf-8')"
+    },
+    {
+     "line": 243,
+     "mode": "",
+     "expr": "open(os.path.join(ORIG, 'mh02-ergebnis.json'), encoding='utf-8')"
+    }
+   ],
+   "writes": []
+  },
+  "files/mh02/build_pdf.py": {
+   "imports": [
+    "json",
+    "markdown",
+    "os"
+   ],
+   "reads": [
+    {
+     "line": 12,
+     "mode": "",
+     "expr": "open(os.path.join(HERE, 'mh02-ergebnis.json'), encoding='utf-8')"
+    },
+    {
+     "line": 9,
+     "mode": "",
+     "expr": "open(os.path.join(HERE, 'MH-02-PRUEFBERICHT.md'), encoding='utf-8')"
+    }
+   ],
+   "writes": [
+    {
+     "line": 56,
+     "mode": "w",
+     "expr": "open(os.path.join(HERE, 'MH-02-PRUEFBERICHT.html'), 'w', encoding='utf-8')"
+    }
+   ]
+  },
+  "files/mh02/mh02_auswertung.py": {
+   "imports": [
+    "collections",
+    "json",
+    "os",
+    "sys"
+   ],
+   "reads": [
+    {
+     "line": 29,
+     "mode": "r",
+     "expr": "open(path, 'r', encoding='utf-8')"
+    },
+    {
+     "line": 41,
+     "mode": "",
+     "expr": "open(path, encoding='utf-8')"
+    }
+   ],
+   "writes": [
+    {
+     "line": 315,
+     "mode": "w",
+     "expr": "open(out_json, 'w', encoding='utf-8')"
+    },
+    {
+     "line": 320,
+     "mode": "w",
+     "expr": "open(out_csv, 'w', encoding='utf-8')"
+    }
+   ]
+  },
+  "files/mh02/mh02_sol_usd.py": {
+   "imports": [
+    "json",
+    "os",
+    "sys"
+   ],
+   "reads": [
+    {
+     "line": 18,
+     "mode": "",
+     "expr": "open(CB_FILE, encoding='utf-8')"
+    },
+    {
+     "line": 21,
+     "mode": "",
+     "expr": "open(OKX_FILE, encoding='utf-8')"
+    }
+   ],
+   "writes": [
+    {
+     "line": 48,
+     "mode": "w",
+     "expr": "open(OUT, 'w', encoding='utf-8')"
+    }
+   ]
+  },
+  "files/mh02/mh02_tests.py": {
+   "imports": [
+    "mh02_auswertung",
+    "os",
+    "sys"
+   ],
+   "reads": [],
+   "writes": []
+  }
+ },
+ "network_calls": [],
+ "subprocess_calls": [],
+ "environment_access": [],
+ "dynamic_code": [],
+ "destructive_operations": [],
+ "hardcoded_secret_findings": [],
+ "conclusion": "Keine Netzwerk-, Shell-, Umgebungsvariablen-, Dynamic-Code- oder destruktiven Aufrufe in den 8 Python-Dateien gefunden. Schreiboperationen sind lokale Dateien innerhalb des jeweiligen Projektordners.",
+ "third_party_imports": {
+  "files/mh02/build_pdf.py": [
+   "markdown"
+  ]
+ },
+ "notes": [
+  "files/mh02/build_pdf.py importiert das Drittmodul markdown; dieses Skript wurde nicht ausgefuehrt und ist fuer Tests/lauf.py nicht erforderlich.",
+  "mh02_auswertung.py/mh02_sol_usd.py/build_pdf.py/bericht.py haben Schreibpfade, wurden aber im Auftrag nicht ausgefuehrt; ihre Schreibziele liegen innerhalb files/.",
+  "Keine .env-, API-Key-, Passwort-, Token- oder Schluesseldateien im 27-Datei-Bestand; token in Daten meint Krypto-Token.",
+  "coinbase.headers enthaelt einen Cloudflare-Header/Cookie (__cf_bm) und wurde nicht ausgefuehrt und nicht ins Transferpaket aufgenommen."
+ ]
+}

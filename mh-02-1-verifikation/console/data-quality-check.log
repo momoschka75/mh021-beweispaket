@@ -1,0 +1,14 @@
+events 3011 actions {'sell': 1348, 'buy': 1652, 'migrate': 3, 'create': 8} trades 3000 mints 424
+time_range_utc 2026-12-11T14:00:00Z 2026-12-11T14:00:17Z
+valid_time_all_trades True invalid 0
+missing_price_trades 467 quotes {'SOL': 2724, 'token': 50, 'USD': 226}
+exact_duplicate_trade_rows 0
+missing_or_empty_signature 0
+candles 11 keys_utc ['13:55', '13:56', '13:57', '13:58', '13:59', '14:00', '14:01', '14:02', '14:03', '14:04', '14:05']
+new_status {'NOT_VERIFIED': 417, 'NO_HIT': 7} verified_hits 0 candidates 0
+new_reason_counts {'bepreister_trade_vor_erstem_buy': 56, 'fehlender_preis': 67, 'kein_buy_mit_preis_nach_create': 189, 'kein_create_im_datensatz': 416, 'quote_nicht_in_usd': 29, 'sell_vor_erstem_buy': 59}
+old_status {'NOT_VERIFIED': 417, 'NO_HIT': 7} verified_hits 0 candidates 0
+future_candles_modified_status_equal True
+future_candles_modified_rows_equal True
+future_candles_old_would_change True
+first_buy_first_usd_new_equal True

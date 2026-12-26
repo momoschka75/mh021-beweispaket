@@ -1,0 +1,54 @@
+{
+ "cases": [
+  {
+   "trade_utc": "14:00:00.000",
+   "chosen_minute_utc": "2026-12-11T13:58:00Z",
+   "expected": "13:58",
+   "status": "PASS",
+   "strict_condition": true
+  },
+  {
+   "trade_utc": "14:00:00.001",
+   "chosen_minute_utc": "2026-12-11T13:59:00Z",
+   "expected": "13:59",
+   "status": "PASS",
+   "strict_condition": true
+  },
+  {
+   "trade_utc": "14:00:59.999",
+   "chosen_minute_utc": "2026-12-11T13:59:00Z",
+   "expected": "13:59",
+   "status": "PASS",
+   "strict_condition": true
+  },
+  {
+   "trade_utc": "14:01:00.000",
+   "chosen_minute_utc": "2026-12-11T13:59:00Z",
+   "expected": "13:59",
+   "status": "PASS",
+   "strict_condition": true
+  },
+  {
+   "trade_utc": "14:01:00.001",
+   "chosen_minute_utc": "2026-12-11T14:00:00Z",
+   "expected": "14:00",
+   "status": "PASS",
+   "strict_condition": true
+  }
+ ],
+ "trades_checked": 3000,
+ "mismatches": 0,
+ "candle_keys": [
+  1796997300,
+  1796997360,
+  1796997420,
+  1796997480,
+  1796997540,
+  1796997600,
+  1796997660,
+  1796997720,
+  1796997780,
+  1796997840,
+  1796997900
+ ]
+}

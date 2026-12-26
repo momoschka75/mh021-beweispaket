@@ -1,0 +1,218 @@
+[
+ {
+  "path": "files/mh-02-1/REPORT.md",
+  "bytes": 15254,
+  "sha256": "34104497d379ba9df2f06511b3ecc57b976e5c914ae4a50c586b7aba1ea435c3",
+  "expected_bytes": 15254,
+  "expected_sha256": "34104497d379ba9df2f06511b3ecc57b976e5c914ae4a50c586b7aba1ea435c3",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/REPORT.pdf",
+  "bytes": 40122,
+  "sha256": "90ae09315a858b5a5f77abc5f5d4508c5ae810e1616c5f794e2dc331d05880b6",
+  "expected_bytes": 40122,
+  "expected_sha256": "90ae09315a858b5a5f77abc5f5d4508c5ae810e1616c5f794e2dc331d05880b6",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/SHA256SUMS.txt",
+  "bytes": 848,
+  "sha256": "7d570cf8d9531bb3e09c7a6fb4ed7107251dfecacd79e912c121463133407c3b",
+  "expected_bytes": 848,
+  "expected_sha256": "7d570cf8d9531bb3e09c7a6fb4ed7107251dfecacd79e912c121463133407c3b",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/ergebnis.json",
+  "bytes": 5165,
+  "sha256": "ee3d3b2aabe3ef9dbd4156b94ad124e0a8dfc0950576bdc4aec4a919c46e20b6",
+  "expected_bytes": 5165,
+  "expected_sha256": "ee3d3b2aabe3ef9dbd4156b94ad124e0a8dfc0950576bdc4aec4a919c46e20b6",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/raw/lauf.txt",
+  "bytes": 2185,
+  "sha256": "d190627d9a9035054c15e1891b218342dbba8c8544eec1df001e5eef5a42e2b3",
+  "expected_bytes": 2185,
+  "expected_sha256": "d190627d9a9035054c15e1891b218342dbba8c8544eec1df001e5eef5a42e2b3",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/scripts/bericht.py",
+  "bytes": 26604,
+  "sha256": "c657e0d8b4feb086f048349cd506c122c40798e3f98265cef8ef2418d272948a",
+  "expected_bytes": 26604,
+  "expected_sha256": "c657e0d8b4feb086f048349cd506c122c40798e3f98265cef8ef2418d272948a",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/scripts/lauf.py",
+  "bytes": 17821,
+  "sha256": "1f785f9432690a3517a0f7950f17f2cebce027f18ed42999f4bc90b35d38577c",
+  "expected_bytes": 17821,
+  "expected_sha256": "1f785f9432690a3517a0f7950f17f2cebce027f18ed42999f4bc90b35d38577c",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/scripts/mh021_auswertung.py",
+  "bytes": 10276,
+  "sha256": "f1059772ea682b8e5287bbef02aaca14dfadc7f81eb87af6c7b1f1fed6165631",
+  "expected_bytes": 10276,
+  "expected_sha256": "f1059772ea682b8e5287bbef02aaca14dfadc7f81eb87af6c7b1f1fed6165631",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/tests/test_mh021.py",
+  "bytes": 14682,
+  "sha256": "3debd7326285abb7c79637e1a817951de46c2b3a72d766d6d1acfacaa66ae048",
+  "expected_bytes": 14682,
+  "expected_sha256": "3debd7326285abb7c79637e1a817951de46c2b3a72d766d6d1acfacaa66ae048",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/tests/testergebnis.txt",
+  "bytes": 1801,
+  "sha256": "1e5cf0c1fbbffc0e757d09fdb8c4035a7a3933c68beab20bc63632fe937b2743",
+  "expected_bytes": 1801,
+  "expected_sha256": "1e5cf0c1fbbffc0e757d09fdb8c4035a7a3933c68beab20bc63632fe937b2743",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh-02-1/vergleich.csv",
+  "bytes": 120437,
+  "sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2",
+  "expected_bytes": 120437,
+  "expected_sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/MH-02-PRUEFBERICHT.html",
+  "bytes": 118559,
+  "sha256": "10e79986dd8037e956433d1b938b95ff87c33d7ce79cede27059c57104f77055",
+  "expected_bytes": 118559,
+  "expected_sha256": "10e79986dd8037e956433d1b938b95ff87c33d7ce79cede27059c57104f77055",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/MH-02-PRUEFBERICHT.md",
+  "bytes": 11121,
+  "sha256": "042a11385f45223aca88806ae67aca8281805d9bef96614481b19dc8e80692a6",
+  "expected_bytes": 11121,
+  "expected_sha256": "042a11385f45223aca88806ae67aca8281805d9bef96614481b19dc8e80692a6",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/MH-02-PRUEFBERICHT.pdf",
+  "bytes": 289833,
+  "sha256": "b7c5384847757c444fbd23640521f9855de7c6908d784ecde040d37d7d989f8b",
+  "expected_bytes": 289833,
+  "expected_sha256": "b7c5384847757c444fbd23640521f9855de7c6908d784ecde040d37d7d989f8b",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/build_pdf.py",
+  "bytes": 3061,
+  "sha256": "a0da423dc0adf82ab7895487d38f869be21a85b99fcac8b00d768f9802735bbb",
+  "expected_bytes": 3061,
+  "expected_sha256": "a0da423dc0adf82ab7895487d38f869be21a85b99fcac8b00d768f9802735bbb",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/coinbase-solusd-1m.json",
+  "bytes": 540,
+  "sha256": "fb939b11c116e29d1cee4e020cc0c50e4176aafa4555ae1e11d5bcbf79337fe4",
+  "expected_bytes": 540,
+  "expected_sha256": "fb939b11c116e29d1cee4e020cc0c50e4176aafa4555ae1e11d5bcbf79337fe4",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/coinbase.headers",
+  "bytes": 1453,
+  "sha256": "823835a7c14c1f7ac31229b0481f78ab25e264aed607b8484514b899a9e71bc3",
+  "expected_bytes": 1453,
+  "expected_sha256": "823835a7c14c1f7ac31229b0481f78ab25e264aed607b8484514b899a9e71bc3",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/manifest-mh02.sha256",
+  "bytes": 1106,
+  "sha256": "4c7fac0226f5159b417404965bedc38ab8ecb60eafa74a574acfb36c97447079",
+  "expected_bytes": 1106,
+  "expected_sha256": "4c7fac0226f5159b417404965bedc38ab8ecb60eafa74a574acfb36c97447079",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02-ergebnis.json",
+  "bytes": 293261,
+  "sha256": "9ebe9a59137d0c8f30aec36e5a0b9fc78d130cf52095c38c4f0ab1df71a6c714",
+  "expected_bytes": 293261,
+  "expected_sha256": "9ebe9a59137d0c8f30aec36e5a0b9fc78d130cf52095c38c4f0ab1df71a6c714",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02-lauf.txt",
+  "bytes": 4072,
+  "sha256": "36a4128666022d223c43042cfca486843c9a3cc27acb209913141332945986e8",
+  "expected_bytes": 4072,
+  "expected_sha256": "36a4128666022d223c43042cfca486843c9a3cc27acb209913141332945986e8",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02-mints.csv",
+  "bytes": 80795,
+  "sha256": "440fbeeb494ba7f6ae1f7f90177b4af14b0948e131c612e789b1d44ec7956215",
+  "expected_bytes": 80795,
+  "expected_sha256": "440fbeeb494ba7f6ae1f7f90177b4af14b0948e131c612e789b1d44ec7956215",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02_auswertung.py",
+  "bytes": 15073,
+  "sha256": "bb1e9ca47257e933e8ce56784d48aa35d0d68dbf795d831f4a1b13d736fb2acf",
+  "expected_bytes": 15073,
+  "expected_sha256": "bb1e9ca47257e933e8ce56784d48aa35d0d68dbf795d831f4a1b13d736fb2acf",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02_sol_usd.py",
+  "bytes": 2360,
+  "sha256": "73f1a83da60d79dd09973b39cd064881951e1a065a556de5902823e3e8abaf66",
+  "expected_bytes": 2360,
+  "expected_sha256": "73f1a83da60d79dd09973b39cd064881951e1a065a556de5902823e3e8abaf66",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/mh02_tests.py",
+  "bytes": 9616,
+  "sha256": "7a8ff1099d175f886a914ca7b111ad449839a61bb3ae7e0c69bcdb84bc164e82",
+  "expected_bytes": 9616,
+  "expected_sha256": "7a8ff1099d175f886a914ca7b111ad449839a61bb3ae7e0c69bcdb84bc164e82",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/okx-solusdt-1m.json",
+  "bytes": 4028,
+  "sha256": "48bfdb36bf9b6ac330f7e965d629b235c1d760ba3832906fa902b8bddfe857fb",
+  "expected_bytes": 4028,
+  "expected_sha256": "48bfdb36bf9b6ac330f7e965d629b235c1d760ba3832906fa902b8bddfe857fb",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/sol-usd-kurse.json",
+  "bytes": 3342,
+  "sha256": "b6ff7288a1449df154d6f1b12207211e393db5d887411df4d77a601ae952a90b",
+  "expected_bytes": 3342,
+  "expected_sha256": "b6ff7288a1449df154d6f1b12207211e393db5d887411df4d77a601ae952a90b",
+  "status": "PASS"
+ },
+ {
+  "path": "files/mh02/solana-sample.jsonl",
+  "bytes": 1717656,
+  "sha256": "c86c137ead1dfb0c3dbee02d7a2024151790db19a8c3000da2157d6159fdc0aa",
+  "expected_bytes": 1717656,
+  "expected_sha256": "c86c137ead1dfb0c3dbee02d7a2024151790db19a8c3000da2157d6159fdc0aa",
+  "status": "PASS"
+ }
+]

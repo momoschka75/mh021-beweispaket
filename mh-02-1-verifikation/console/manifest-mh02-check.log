@@ -1,0 +1,13 @@
+MH-02-PRUEFBERICHT.pdf: OK
+MH-02-PRUEFBERICHT.md: OK
+MH-02-PRUEFBERICHT.html: OK
+mh02-ergebnis.json: OK
+mh02-mints.csv: OK
+sol-usd-kurse.json: OK
+mh02_auswertung.py: OK
+mh02_sol_usd.py: OK
+mh02_tests.py: OK
+build_pdf.py: OK
+solana-sample.jsonl: OK
+coinbase-solusd-1m.json: OK
+okx-solusdt-1m.json: OK

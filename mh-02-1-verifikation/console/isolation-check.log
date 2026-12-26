@@ -1,0 +1,7 @@
+host_uid: uid=176388024(fba81f118803b683952b8c7f9c) gid=1001(freebuff) groups=1001(freebuff)
+unshare -n only: unshare: unshare failed: Operation not permitted
+rc=1
+unshare -Un id: uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
+unshare -Un network test:
+connect_ex 1.1.1.1:443 = 101
+dns_error: gaierror [Errno -3] Temporary failure in name resolution

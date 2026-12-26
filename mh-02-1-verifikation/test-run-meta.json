@@ -1,0 +1,19 @@
+{
+ "command": "PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/tests/test_mh021.py -v",
+ "isolation": "unshare -Un + env -i + PYTHONDONTWRITEBYTECODE=1; UID im Namespace nobody; Netzwerk nicht erreichbar",
+ "workdir": "verify-work/test-copy",
+ "start_utc": "2026-12-25T20:37:40Z",
+ "end_utc": "2026-12-25T20:37:41Z",
+ "exit_code": 0,
+ "tests_run": 13,
+ "passed": 13,
+ "failed": 0,
+ "errors": 0,
+ "skipped": 0,
+ "warnings": 0,
+ "unittest_runtime": "0.476s",
+ "console_log": "console/test-run.log",
+ "console_log_sha256": "d0c64cb93cf0efd797f39b40b61c011abed290bf90c2f7ea4c4ad1c0612e18b1",
+ "contains_OK": true,
+ "status": "PASS"
+}

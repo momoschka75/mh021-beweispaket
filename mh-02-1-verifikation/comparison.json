@@ -1,0 +1,72 @@
+{
+ "files": {
+  "files/mh-02-1/ergebnis.json": {
+   "delivered": {
+    "bytes": 5165,
+    "sha256": "ee3d3b2aabe3ef9dbd4156b94ad124e0a8dfc0950576bdc4aec4a919c46e20b6"
+   },
+   "reproduced": {
+    "bytes": 5165,
+    "sha256": "c8681bb2315e2ed7095c51cf09a6c2c12650d9a86eaf32056ef7df21abb18973"
+   },
+   "byte_equal": false
+  },
+  "files/mh-02-1/vergleich.csv": {
+   "delivered": {
+    "bytes": 120437,
+    "sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2"
+   },
+   "reproduced": {
+    "bytes": 120437,
+    "sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2"
+   },
+   "byte_equal": true
+  },
+  "files/mh-02-1/raw/lauf.txt": {
+   "delivered": {
+    "bytes": 2185,
+    "sha256": "d190627d9a9035054c15e1891b218342dbba8c8544eec1df001e5eef5a42e2b3"
+   },
+   "reproduced": {
+    "bytes": 2185,
+    "sha256": "27b96f55537381c9d47c4e13bde626d2a936d8473a77dbc90d42a1e6b7e3fd50"
+   },
+   "byte_equal": false
+  }
+ },
+ "ergebnis_json": {
+  "byte_equal": false,
+  "structural_diff_paths": [
+   "/erstellt_utc"
+  ],
+  "normalized_semantic_equal": true,
+  "canonical_sha256_without_timestamp": "38efde0b82340befe052b331ba710934ce9ad4c302b6e16565fa0210b4a3e677",
+  "notes": "Einziger Unterschied ist erstellt_utc (2026-12-25T15:21:23Z -> 2026-12-25T20:37:49Z)."
+ },
+ "raw_lauf_txt": {
+  "byte_equal": false,
+  "diff_lines": [
+   "Zeile 2: Zeit (UTC): 2026-12-25T15:21:23Z -> 2026-12-25T20:37:49Z"
+  ],
+  "normalized_semantic_equal": true,
+  "normalized_sha256": "5daf1f1d2048d1e0b203f69a8202426779761a24d1f86524e82788b1023644d2"
+ },
+ "tests": {
+  "delivered_testergebnis": {
+   "bytes": 1801,
+   "sha256": "1e5cf0c1fbbffc0e757d09fdb8c4035a7a3933c68beab20bc63632fe937b2743"
+  },
+  "fresh_console": {
+   "bytes": 1801,
+   "sha256": "d0c64cb93cf0efd797f39b40b61c011abed290bf90c2f7ea4c4ad1c0612e18b1"
+  },
+  "byte_equal": false,
+  "normalized_equal_ignoring_runtime": true,
+  "diff": "nur Laufzeitzeile: 0.303s -> 0.476s"
+ },
+ "other_files_unchanged_after_run": true,
+ "changed_paths_after_lauf": [
+  "files/mh-02-1/ergebnis.json",
+  "files/mh-02-1/raw/lauf.txt"
+ ]
+}

@@ -1,0 +1,10 @@
+--- verify-work/frozen/files/mh-02-1/tests/testergebnis.txt	2026-12-25 20:36:38.015073921 +0000
++++ files/mh-02-1-verifikation/console/test-run.log	2026-12-25 20:37:41.377189085 +0000
+@@ -13,6 +13,6 @@
+ test_13_echtdaten_korrektur (__main__.ZeitlicheKursberechnung.test_13_echtdaten_korrektur) ... ok
+ 
+ ----------------------------------------------------------------------
+-Ran 13 tests in 0.303s
++Ran 13 tests in 0.476s
+ 
+ OK

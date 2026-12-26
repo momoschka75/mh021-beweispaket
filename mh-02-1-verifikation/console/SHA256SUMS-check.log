@@ -1,0 +1,10 @@
+./REPORT.md: OK
+./REPORT.pdf: OK
+./ergebnis.json: OK
+./raw/lauf.txt: OK
+./scripts/bericht.py: OK
+./scripts/lauf.py: OK
+./scripts/mh021_auswertung.py: OK
+./tests/test_mh021.py: OK
+./tests/testergebnis.txt: OK
+./vergleich.csv: OK

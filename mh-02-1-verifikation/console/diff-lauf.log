@@ -1,0 +1,29 @@
+--- verify-work/frozen/files/mh-02-1/raw/lauf.txt	2026-12-25 20:36:38.014186064 +0000
++++ verify-work/run-copy/files/mh-02-1/raw/lauf.txt	2026-12-25 20:37:49.539563729 +0000
+@@ -1,5 +1,5 @@
+ MH-02.1 - Lauf auf dem kostenlosen Datensatz aus MH-02
+-Zeit (UTC): 2026-12-25T15:21:23Z
++Zeit (UTC): 2026-12-25T20:37:49Z
+ alt = Schlusskurs derselben Minute (MH-02); neu = letzte abgeschlossene Minute vor dem Trade
+ 
+ Datenbasis: 3011 Events, 3000 Trades, 424 Mints, 11 Kerzen (Coinbase SOL-USD 1m)
+--- JSON structural diff (from comparison.json) ---
+{
+ "ergebnis_json": {
+  "byte_equal": false,
+  "structural_diff_paths": [
+   "/erstellt_utc"
+  ],
+  "normalized_semantic_equal": true,
+  "canonical_sha256_without_timestamp": "38efde0b82340befe052b331ba710934ce9ad4c302b6e16565fa0210b4a3e677",
+  "notes": "Einziger Unterschied ist erstellt_utc (2026-12-25T15:21:23Z -> 2026-12-25T20:37:49Z)."
+ },
+ "raw_lauf_txt": {
+  "byte_equal": false,
+  "diff_lines": [
+   "Zeile 2: Zeit (UTC): 2026-12-25T15:21:23Z -> 2026-12-25T20:37:49Z"
+  ],
+  "normalized_semantic_equal": true,
+  "normalized_sha256": "5daf1f1d2048d1e0b203f69a8202426779761a24d1f86524e82788b1023644d2"
+ }
+}

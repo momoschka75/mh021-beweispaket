@@ -1,0 +1,35 @@
+{
+ "command": "PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/scripts/lauf.py",
+ "isolation": "unshare -Un + env -i + PYTHONDONTWRITEBYTECODE=1; UID im Namespace nobody; Netzwerk nicht erreichbar",
+ "workdir": "verify-work/run-copy",
+ "start_utc": "2026-12-25T20:37:49Z",
+ "end_utc": "2026-12-25T20:37:49Z",
+ "wall_clock_note": "Start und Ende in derselben UTC-Sekunde; Laufzeit unter 1 Sekunde",
+ "exit_code": 0,
+ "stdout_bytes": 2186,
+ "stderr_bytes": 0,
+ "console_log": "console/lauf-run.log",
+ "console_log_sha256": "95a0a8aac65f0c1d0e60c82228e47159ac7883551c05617ecfc95791508092e5",
+ "generated_files": {
+  "files/mh-02-1/ergebnis.json": {
+   "bytes": 5165,
+   "sha256": "c8681bb2315e2ed7095c51cf09a6c2c12650d9a86eaf32056ef7df21abb18973",
+   "changed_vs_delivered": true
+  },
+  "files/mh-02-1/vergleich.csv": {
+   "bytes": 120437,
+   "sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2",
+   "changed_vs_delivered": false
+  },
+  "files/mh-02-1/raw/lauf.txt": {
+   "bytes": 2185,
+   "sha256": "27b96f55537381c9d47c4e13bde626d2a936d8473a77dbc90d42a1e6b7e3fd50",
+   "changed_vs_delivered": true
+  }
+ },
+ "changed_paths_after_run": [
+  "files/mh-02-1/ergebnis.json",
+  "files/mh-02-1/raw/lauf.txt"
+ ],
+ "status": "PASS"
+}

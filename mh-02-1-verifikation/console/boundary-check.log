@@ -1,0 +1,11 @@
+14:00:00.000 -> 2026-12-11T13:58:00Z expected 13:58 PASS m+60<t: True next_also_valid: False
+14:00:00.001 -> 2026-12-11T13:59:00Z expected 13:59 PASS m+60<t: True next_also_valid: False
+14:00:59.999 -> 2026-12-11T13:59:00Z expected 13:59 PASS m+60<t: True next_also_valid: False
+14:01:00.000 -> 2026-12-11T13:59:00Z expected 13:59 PASS m+60<t: True next_also_valid: False
+14:01:00.001 -> 2026-12-11T14:00:00Z expected 14:00 PASS m+60<t: True next_also_valid: False
+candle_keys 11 [1796997300, 1796997360] [1796997840, 1796997900]
+trades_checked 3000 mismatches 0
+actual_analysis_path_calls:
+  mode="same_minute", check_time=False -> 1
+  mode="previous_closed", check_time=True -> 1
+evaluate_mint_rate_call: True

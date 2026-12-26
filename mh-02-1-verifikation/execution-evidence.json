@@ -1,0 +1,233 @@
+{
+ "schema": "mh021-execution-evidence-v1",
+ "generated_utc": "2026-12-25T20:40:54Z",
+ "commit_sha": "466ccb48071f3ce64e4e49a33f01ba811b740169",
+ "audit_type": "frischer Ausfuehrungslauf in getrennter Umgebung; keine unabhaengige Drittpruefung",
+ "status_summary": {
+  "dateiintegritaet": {
+   "status": "PASS",
+   "detail": "27/27 Dateien, beide Manifeste 13/13 und 10/10 OK"
+  },
+  "tests": {
+   "status": "PASS",
+   "detail": "13/13 OK, 0 failed/skipped/errors, Exit 0"
+  },
+  "analyse_reproduziert": {
+   "status": "PASS",
+   "detail": "vergleich.csv byteidentisch; ergebnis.json und raw/lauf.txt nur Zeitstempel verschieden; semantisch gleich"
+  },
+  "fachliche_methodik": {
+   "status": "PASS",
+   "detail": "im Scope des 424-Mint-Samples: strikte Zeitregel im Ausfuehrungspfad; 5/5 Grenzfaelle PASS; 3000/3000 Trades konsistent; Zukunftskerzen-Test bestanden"
+  },
+  "unabhaengige_Drittpruefung": {
+   "status": "NOT_VERIFIED",
+   "detail": "Freebuff hat die Dateien bereitgestellt; dieser Lauf ist kein unabhaengiger Drittnachweis"
+  },
+  "ausserhalb_scope_92_tage": {
+   "status": "NOT_VERIFIED",
+   "detail": "nicht Bestandteil des 424-Mint-Samples; nicht getestet"
+  }
+ },
+ "environment": {
+  "commit_sha": "466ccb48071f3ce64e4e49a33f01ba811b740169",
+  "repository": "https://github.com/momoschka75/mh021-originale",
+  "branch_state": "detached HEAD at commit (git clone, checkout exact SHA)",
+  "python_version": "3.12.3",
+  "os": "Linux",
+  "arch": "x86_64",
+  "kernel": "7.0.0-38-generic",
+  "host_uid": "176388024 (unprivileged)",
+  "audit_start_utc": "2026-12-25T20:36:37Z",
+  "generated_utc": "2026-12-25T20:40:54Z",
+  "frozen_workdir_rel": "verify-work/frozen",
+  "git_status_before": "clean (detached HEAD)",
+  "target_file_count": 27,
+  "target_counts": {
+   "files/mh02": 16,
+   "files/mh-02-1": 11
+  },
+  "all_repo_files": 29,
+  "executed_scripts": [
+   "files/mh-02-1/tests/test_mh021.py",
+   "files/mh-02-1/scripts/lauf.py"
+  ],
+  "isolation": {
+   "mechanism": "unshare -Un (neuer User- und Netzwerk-Namespace) je Lauf; env -i; getrennte temporaere Kopien",
+   "uid_inside_namespace": "65534(nobody)",
+   "host_privileges": "keine; Host-Prozess laeuft als unprivilegierter Benutzer",
+   "network_check": "connect_ex(1.1.1.1:443)=101; DNS gaierror -3",
+   "network_namespace_isolated": true,
+   "isolated_working_copies": [
+    "verify-work/test-copy",
+    "verify-work/run-copy"
+   ],
+   "originals_untouched": true
+  }
+ },
+ "file_inventory": "file-inventory.json",
+ "security_review": "security-review.json",
+ "manifest_checks": {
+  "checks": [
+   {
+    "manifest": "files/mh02/manifest-mh02.sha256",
+    "command": "(cd files/mh02 && sha256sum -c manifest-mh02.sha256)",
+    "exit_code": 0,
+    "entries_ok": 13,
+    "entries_expected": 13,
+    "failed_lines": 0,
+    "log": "console/manifest-mh02-check.log",
+    "log_sha256": "a72af869fdaefac01b53ecd8d80f85cf9bfee8febcbf8777d18e0ef6007a52d3",
+    "status": "PASS"
+   },
+   {
+    "manifest": "files/mh-02-1/SHA256SUMS.txt",
+    "command": "(cd files/mh-02-1 && sha256sum -c SHA256SUMS.txt)",
+    "exit_code": 0,
+    "entries_ok": 10,
+    "entries_expected": 10,
+    "failed_lines": 0,
+    "log": "console/SHA256SUMS-check.log",
+    "log_sha256": "3ee6924129ed24c41fee08660a58575fe227f82546ec0c612beed597a21c078b",
+    "status": "PASS"
+   }
+  ]
+ },
+ "test_run": {
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/tests/test_mh021.py -v",
+  "isolation": "unshare -Un + env -i + PYTHONDONTWRITEBYTECODE=1; UID im Namespace nobody; Netzwerk nicht erreichbar",
+  "workdir": "verify-work/test-copy",
+  "start_utc": "2026-12-25T20:37:40Z",
+  "end_utc": "2026-12-25T20:37:41Z",
+  "exit_code": 0,
+  "tests_run": 13,
+  "passed": 13,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "unittest_runtime": "0.476s",
+  "console_log": "console/test-run.log",
+  "console_log_sha256": "d0c64cb93cf0efd797f39b40b61c011abed290bf90c2f7ea4c4ad1c0612e18b1",
+  "contains_OK": true,
+  "status": "PASS"
+ },
+ "lauf_run": {
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/scripts/lauf.py",
+  "isolation": "unshare -Un + env -i + PYTHONDONTWRITEBYTECODE=1; UID im Namespace nobody; Netzwerk nicht erreichbar",
+  "workdir": "verify-work/run-copy",
+  "start_utc": "2026-12-25T20:37:49Z",
+  "end_utc": "2026-12-25T20:37:49Z",
+  "wall_clock_note": "Start und Ende in derselben UTC-Sekunde; Laufzeit unter 1 Sekunde",
+  "exit_code": 0,
+  "stdout_bytes": 2186,
+  "stderr_bytes": 0,
+  "console_log": "console/lauf-run.log",
+  "console_log_sha256": "95a0a8aac65f0c1d0e60c82228e47159ac7883551c05617ecfc95791508092e5",
+  "generated_files": {
+   "files/mh-02-1/ergebnis.json": {
+    "bytes": 5165,
+    "sha256": "c8681bb2315e2ed7095c51cf09a6c2c12650d9a86eaf32056ef7df21abb18973",
+    "changed_vs_delivered": true
+   },
+   "files/mh-02-1/vergleich.csv": {
+    "bytes": 120437,
+    "sha256": "0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2",
+    "changed_vs_delivered": false
+   },
+   "files/mh-02-1/raw/lauf.txt": {
+    "bytes": 2185,
+    "sha256": "27b96f55537381c9d47c4e13bde626d2a936d8473a77dbc90d42a1e6b7e3fd50",
+    "changed_vs_delivered": true
+   }
+  },
+  "changed_paths_after_run": [
+   "files/mh-02-1/ergebnis.json",
+   "files/mh-02-1/raw/lauf.txt"
+  ],
+  "status": "PASS"
+ },
+ "comparison": "comparison.json",
+ "boundary_check": {
+  "file": "boundary-check.json",
+  "cases": [
+   {
+    "trade_utc": "14:00:00.000",
+    "chosen_minute_utc": "2026-12-11T13:58:00Z",
+    "expected": "13:58",
+    "status": "PASS",
+    "strict_condition": true
+   },
+   {
+    "trade_utc": "14:00:00.001",
+    "chosen_minute_utc": "2026-12-11T13:59:00Z",
+    "expected": "13:59",
+    "status": "PASS",
+    "strict_condition": true
+   },
+   {
+    "trade_utc": "14:00:59.999",
+    "chosen_minute_utc": "2026-12-11T13:59:00Z",
+    "expected": "13:59",
+    "status": "PASS",
+    "strict_condition": true
+   },
+   {
+    "trade_utc": "14:01:00.000",
+    "chosen_minute_utc": "2026-12-11T13:59:00Z",
+    "expected": "13:59",
+    "status": "PASS",
+    "strict_condition": true
+   },
+   {
+    "trade_utc": "14:01:00.001",
+    "chosen_minute_utc": "2026-12-11T14:00:00Z",
+    "expected": "14:00",
+    "status": "PASS",
+    "strict_condition": true
+   }
+  ],
+  "trades_checked": 3000,
+  "mismatches": 0
+ },
+ "deviations": [
+  {
+   "type": "timestamp_only",
+   "file": "files/mh-02-1/ergebnis.json",
+   "detail": "erstellt_utc 15:21:23Z -> 20:37:49Z; sonst identisch"
+  },
+  {
+   "type": "timestamp_only",
+   "file": "files/mh-02-1/raw/lauf.txt",
+   "detail": "Zeile 2 Zeit (UTC) geaendert; sonst identisch"
+  },
+  {
+   "type": "runtime_only",
+   "file": "files/mh-02-1/tests/testergebnis.txt",
+   "detail": "frischer Testlauf 0.476s statt 0.303s; 13 Tests OK; normale Laufzeitschwankung"
+  }
+ ],
+ "excluded_from_transfer_but_in_27": [
+  {
+   "path": "files/mh02/coinbase.headers",
+   "reason": "HTTP-Header mit Cloudflare-Cookie; weiterhin zutreffend; nicht ausgefuehrt"
+  },
+  {
+   "path": "files/mh02/mh02-lauf.txt",
+   "reason": "Laufprotokoll/Log; weiterhin zutreffend; nicht ausgefuehrt"
+  }
+ ],
+ "not_executed": [
+  "files/mh-02-1/scripts/bericht.py",
+  "files/mh02/build_pdf.py",
+  "files/mh02/mh02_auswertung.py",
+  "files/mh02/mh02_sol_usd.py",
+  "files/mh02/mh02_tests.py"
+ ],
+ "artifacts": {
+  "report": "PRUEFBERICHT-MH-02.1.md",
+  "console_dir": "console/",
+  "reproduced_dir": "reproduced/",
+  "sha256_manifest": "EVIDENCE-SHA256SUMS.txt"
+ }
+}

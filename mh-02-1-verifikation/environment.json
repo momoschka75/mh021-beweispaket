@@ -1,0 +1,36 @@
+{
+ "commit_sha": "466ccb48071f3ce64e4e49a33f01ba811b740169",
+ "repository": "https://github.com/momoschka75/mh021-originale",
+ "branch_state": "detached HEAD at commit (git clone, checkout exact SHA)",
+ "python_version": "3.12.3",
+ "os": "Linux",
+ "arch": "x86_64",
+ "kernel": "7.0.0-38-generic",
+ "host_uid": "176388024 (unprivileged)",
+ "audit_start_utc": "2026-12-25T20:36:37Z",
+ "generated_utc": "2026-12-25T20:40:54Z",
+ "frozen_workdir_rel": "verify-work/frozen",
+ "git_status_before": "clean (detached HEAD)",
+ "target_file_count": 27,
+ "target_counts": {
+  "files/mh02": 16,
+  "files/mh-02-1": 11
+ },
+ "all_repo_files": 29,
+ "executed_scripts": [
+  "files/mh-02-1/tests/test_mh021.py",
+  "files/mh-02-1/scripts/lauf.py"
+ ],
+ "isolation": {
+  "mechanism": "unshare -Un (neuer User- und Netzwerk-Namespace) je Lauf; env -i; getrennte temporaere Kopien",
+  "uid_inside_namespace": "65534(nobody)",
+  "host_privileges": "keine; Host-Prozess laeuft als unprivilegierter Benutzer",
+  "network_check": "connect_ex(1.1.1.1:443)=101; DNS gaierror -3",
+  "network_namespace_isolated": true,
+  "isolated_working_copies": [
+   "verify-work/test-copy",
+   "verify-work/run-copy"
+  ],
+  "originals_untouched": true
+ }
+}

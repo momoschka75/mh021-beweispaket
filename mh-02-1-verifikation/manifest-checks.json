@@ -1,0 +1,26 @@
+{
+ "checks": [
+  {
+   "manifest": "files/mh02/manifest-mh02.sha256",
+   "command": "(cd files/mh02 && sha256sum -c manifest-mh02.sha256)",
+   "exit_code": 0,
+   "entries_ok": 13,
+   "entries_expected": 13,
+   "failed_lines": 0,
+   "log": "console/manifest-mh02-check.log",
+   "log_sha256": "a72af869fdaefac01b53ecd8d80f85cf9bfee8febcbf8777d18e0ef6007a52d3",
+   "status": "PASS"
+  },
+  {
+   "manifest": "files/mh-02-1/SHA256SUMS.txt",
+   "command": "(cd files/mh-02-1 && sha256sum -c SHA256SUMS.txt)",
+   "exit_code": 0,
+   "entries_ok": 10,
+   "entries_expected": 10,
+   "failed_lines": 0,
+   "log": "console/SHA256SUMS-check.log",
+   "log_sha256": "3ee6924129ed24c41fee08660a58575fe227f82546ec0c612beed597a21c078b",
+   "status": "PASS"
+  }
+ ]
+}
