@@ -1,0 +1,26 @@
+name: paket-entpacken
+on:
+  push:
+    paths:
+      - '.github/workflows/paket-entpacken.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ZIP pruefen und entpacken
+        run: |
+          curl -fsSL -o /tmp/paket.zip https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation.zip
+          echo "096287202cb9cea700bcb59739f155da2553168d406016d3212dbda6b3c692ed  /tmp/paket.zip" | sha256sum -c -
+          rm -rf mh-02-1-verifikation
+          unzip -q /tmp/paket.zip -d .
+          cd mh-02-1-verifikation && sha256sum -c EVIDENCE-SHA256SUMS.txt
+      - name: Dateien committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mh-02-1-verifikation
+          git commit -m "Beweispaket: 23 Dateien aus dem ZIP entpackt" || true
+          git push
