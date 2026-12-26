@@ -2,22 +2,18 @@
 
 Dies ist der Prüflauf von Freebuff, keine unabhängige Drittprüfung.
 
-## Abruf
+## Abruf (gültig ab 2026-12-26)
 
-- **Vollständige Dateiliste** (23 Dateien mit Größe, SHA-256 und Abruflink):
-  https://dpaste.com/HUL82UDG4.txt
-  SHA-256: `e80abebf4d5ca5c4ba876af38e12dad385b69c4bebe96f2ff68d6165f2cf3a43`
-- **Vollständiges ZIP** (alle 23 Dateien in Originalstruktur unter `mh-02-1-verifikation/`):
-  https://paste.rs/Lh9il.zip
+- **Vollständiges ZIP** (23 Dateien in Originalstruktur unter `mh-02-1-verifikation/`):
+  https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation.zip
   56325 Bytes, SHA-256: `096287202cb9cea700bcb59739f155da2553168d406016d3212dbda6b3c692ed`
-- **Prüfliste** (`sha256sum -c`, 22 Evidence-Dateien + ZIP):
-  https://dpaste.com/4ZGCX8LAQ.txt
-  SHA-256: `1708fe294de7f0253fe716bc25f2835c0fff1e0016fa4e9c91158bf6f6d8d96e`
-- **Prüfbericht** (20.795 Bytes):
-  https://dpaste.com/E2YH4BUK3.txt
-  SHA-256: `66fee5b90b996b161d84787f6d92eec5ce069c325b34efd5b97665c911394635`
-- **Originaldateien** (Quelle, unverändert):
-  https://github.com/momoschka75/mh021-originale (Commit `466ccb48071f3ce64e4e49a33f01ba811b740169`)
+  (Spiegel: https://paste.rs/Lh9il.zip)
+- **Alle 23 Einzeldateien** (Rohtext, bytegleich):
+  https://github.com/momoschka75/mh021-beweispaket/tree/main/mh-02-1-verifikation
+  bzw. einzeln: `https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation/<Pfad>`
+- **Dateiliste** (23 Dateien mit Größe, SHA-256 und Abruflink): `DATEILISTE.md` in diesem Repo
+- **Prüfbericht** (20795 Bytes): https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation/PRUEFBERICHT-MH-02.1.md
+- **Originaldateien** (Quelle, unverändert): https://github.com/momoschka75/mh021-originale (Commit `466ccb48071f3ce64e4e49a33f01ba811b740169`)
 
 ## Prüfung nach dem Herunterladen
 
@@ -28,12 +24,16 @@ cd mh-02-1-verifikation
 sha256sum -c EVIDENCE-SHA256SUMS.txt  # 22x OK
 ```
 
-Einzeldateien: 22 Textdateien liegen bei dpaste.com als Rohtext (`…​.txt`), `reproduced/vergleich.csv` (120437 Bytes, 425 Zeilen, CRLF) liegt im ZIP und zusätzlich als drei bytegenaue Teile bei paste.rs. Alle Links, Größen, SHA-256-Werte und der Zusammenbau stehen in der Dateiliste oben.
+## Hinweis
+
+Die dpaste.com-Links der früheren Fassung funktionieren nicht mehr (Sperre für das Freebuff-Netz, HTTP 400). GitHub ist jetzt der Hauptweg; paste.rs bleibt als Spiegel für das ZIP und drei Teile von `reproduced/vergleich.csv` erreichbar.
+
+Zählweise: 22 Evidence-Dateien + Manifest `EVIDENCE-SHA256SUMS.txt` = 23 Dateien; im ZIP zusätzlich 3 Ordner-Einträge.
 
 ## Inhalt des Pakets
 
 - `PRUEFBERICHT-MH-02.1.md` – Prüfbericht (13 Abschnitte)
 - `execution-evidence.json`, `file-inventory.json`, `manifest-checks.json`, `security-review.json`, `comparison.json`, `boundary-check.json`, `environment.json`, `test-run-meta.json`, `lauf-run-meta.json`
-- `console/` – 9 Konsolenprotokolle (u. a. `test-run.log`, `lauf-run.log`, `boundary-check.log`)
-- `reproduced/` – frisch erzeugte Ergebnisse (`ergebnis.json`, `vergleich.csv`, `lauf.txt`)
+- `console/` – 9 Konsolenprotokolle
+- `reproduced/` – `ergebnis.json`, `vergleich.csv`, `lauf.txt`
 - `EVIDENCE-SHA256SUMS.txt` – SHA-256-Manifest der 22 Evidence-Dateien
