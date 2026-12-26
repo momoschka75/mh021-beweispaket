@@ -1,0 +1,61 @@
+name: dateiliste
+on:
+  push:
+    paths:
+      - '.github/workflows/dateiliste.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: DATEILISTE.md erzeugen
+        run: |
+          python3 - <<'PY'
+          import os, hashlib, urllib.parse
+          base = 'mh-02-1-verifikation'
+          raw = 'https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation/'
+          def h(p):
+              return hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          rels = []
+          for root, dirs, fs in os.walk(base):
+              dirs.sort()
+              for f in sorted(fs):
+                  rels.append(os.path.relpath(os.path.join(root, f), base))
+          man = 'EVIDENCE-SHA256SUMS.txt'
+          order = [man] + sorted([r for r in rels if r != man])
+          L = []
+          L.append('# MH-02.1 - Beweispaket: Dateiliste, Groessen, SHA-256 und Abruflinks')
+          L.append('')
+          L.append('Quelle: Ordner `mh-02-1-verifikation/` in diesem Repo (23 Dateien = 22 Evidence-Dateien + Manifest `EVIDENCE-SHA256SUMS.txt`).')
+          L.append('Dies ist der Freebuff-Prueflauf, keine unabhaengige Drittpruefung.')
+          L.append('')
+          L.append('## 1. Vollstaendiges ZIP')
+          L.append('')
+          L.append('| Datei | Groesse (Bytes) | SHA-256 | Link |')
+          L.append('|---|---:|---|---|')
+          L.append('| `mh-02-1-verifikation.zip` | %d | `%s` | https://raw.githubusercontent.com/momoschka75/mh021-beweispaket/main/mh-02-1-verifikation.zip (Spiegel: https://paste.rs/Lh9il.zip) |' % (os.path.getsize('mh-02-1-verifikation.zip'), h('mh-02-1-verifikation.zip')))
+          L.append('')
+          L.append('## 2. Einzeldateien (Rohtext auf GitHub)')
+          L.append('')
+          L.append('| Datei | Groesse (Bytes) | SHA-256 | Abruflink |')
+          L.append('|---|---:|---|---|')
+          for r in order:
+              p = os.path.join(base, r)
+              L.append('| `%s` | %d | `%s` | %s%s |' % (r, os.path.getsize(p), h(p), raw, urllib.parse.quote(r)))
+          L.append('')
+          L.append('## 3. Hinweise')
+          L.append('')
+          L.append('- Herkunft: ZIP gebaut am 2026-12-26 aus `files/mh-02-1-verifikation/`; Inhalt unveraendert, nichts erneut ausgefuehrt.')
+          L.append('- Die dpaste.com-Links der frueheren Fassung funktionieren nicht mehr (Sperre fuer das Freebuff-Netz, HTTP 400).')
+          L.append('- Spiegel: https://paste.rs/Lh9il.zip sowie drei bytegenaue Teile von `reproduced/vergleich.csv`: https://paste.rs/g7f9n , https://paste.rs/puHmI , https://paste.rs/DnDVI')
+          open('DATEILISTE.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+          PY
+      - name: Dateien committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add DATEILISTE.md
+          git commit -m "DATEILISTE.md erzeugt" || true
+          git push
