@@ -1,0 +1,23 @@
+name: zip-spiegel
+on:
+  push:
+    paths:
+      - '.github/workflows/zip-spiegel.yml'
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ZIP holen und pruefen
+        run: |
+          curl -fsSL -o mh-02-1-verifikation.zip https://paste.rs/Lh9il.zip
+          echo "096287202cb9cea700bcb59739f155da2553168d406016d3212dbda6b3c692ed  mh-02-1-verifikation.zip" | sha256sum -c -
+      - name: ZIP committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mh-02-1-verifikation.zip
+          git commit -m "ZIP-Spiegel (SHA-256 geprueft)" || true
+          git push
